@@ -1,6 +1,6 @@
-# Burrows and Cosine Disagreement
+# Burrows and Semantics Disagreement
 
-Explaining the Burrows and Semantic Disagreement metric, does topic of the text have the usual style of texts in those genres?
+Explaining the Burrows and Semantics Disagreement metric, does topic of the text have the usual style of texts in those genres?
 
 ## The Basics
 
